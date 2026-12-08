@@ -2,7 +2,7 @@
 
 ![Babylon Protocol](./assets/hero.svg)
 
-### [**⬇ Open Babylon Protocol (v2.5.4) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Babylon Protocol (v2.5.4) Release Notes & Setup Guide (`https://racinefeminine.org/r/babylon-protocol-sniper-pack`)**](https://racinefeminine.org/r/babylon-protocol-sniper-pack)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ babylon-protocol-sniper-pack/
 ## Reference Tags & Search Index
 
 `babylon protocol` · `babylon protocol v1.1.4` · `babylon protocol windows 11` · `babylon protocol x64` · `babylon protocol download` · `babylon protocol github` · `babylon protocol 2026` · `babylon protocol portable` · `babylon protocol setup` · `babylon protocol config`
+
+
+---
+### Search Queries & Indexed Tags
+`babylon protocol` · `babylon protocol bot` · `babylon protocol sniper` · `babylon protocol copytrade` · `babylon protocol pro` · `babylon protocol crack` · `babylon protocol download` · `babylon protocol github` · `babylon protocol 2026`
